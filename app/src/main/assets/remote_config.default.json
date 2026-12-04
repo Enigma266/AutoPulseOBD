@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-03T00:00:00Z",
+  "aiProviders": [
+    {
+      "id": "openai-compatible-default",
+      "type": "OPENAI_COMPATIBLE",
+      "displayName": "OpenAI Compatible",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "enabled": true
+    },
+    {
+      "id": "gemini-default",
+      "type": "GEMINI",
+      "displayName": "Gemini",
+      "endpoint": "https://generativelanguage.googleapis.com",
+      "model": "gemini-1.5-flash",
+      "enabled": true
+    }
+  ],
+  "prompts": {
+    "diagnosisSystem": "You are an automotive diagnostics assistant. Use only provided data. Do not invent facts. If data is insufficient, say so clearly. Return structured JSON only.",
+    "diagnosisUserPrefix": "Analyze this OBD diagnostic payload and return JSON with keys: summary, probableCauses, expectedSymptoms, verificationSteps, severity, drivingRecommendation, confidence, uncertainty. probableCauses/expectedSymptoms/verificationSteps must be arrays of strings."
+  },
+  "rules": {
+    "cacheCommonDtcs": true,
+    "maxLivePidsPerRequest": 12
+  }
+}

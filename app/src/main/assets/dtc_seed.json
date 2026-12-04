@@ -1,0 +1,6 @@
+[
+  { "code": "P0300", "description": "Random/Multiple Cylinder Misfire Detected" },
+  { "code": "P0420", "description": "Catalyst System Efficiency Below Threshold (Bank 1)" },
+  { "code": "P0171", "description": "System Too Lean (Bank 1)" },
+  { "code": "P0115", "description": "Engine Coolant Temperature Circuit Malfunction" }
+]

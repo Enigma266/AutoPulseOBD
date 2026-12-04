@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        Allow cleartext HTTP only for local / emulator AI endpoints
+        (e.g. Ollama on http://127.0.0.1:11434). These are loopback / host
+        addresses that never leave the device.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+
+    <!-- Everything else must use HTTPS. -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
